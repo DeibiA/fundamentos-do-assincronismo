@@ -138,4 +138,11 @@ console.log("Pontos:", pontos);
 
 // Escreva o código do Bloco 4 abaixo:
 
+//--- Atividade 4.1
+console.log("1. Iniciando busca no servidor...");
 
+setTimeout(() => {
+  console.log("2. Dados recebidos do servidor com sucesso...")
+}, 2000);
+
+console.log("3. Interface continua responsiva enquanto aguardo...");
